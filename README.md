@@ -21,4 +21,11 @@ Open `index.html` in any browser. No build tools or dependencies.
 3. Your site will be live at `https://<username>.github.io/<repo>/`.
 
 ## Team
-Basic Electrical Engineering, First Year Engineering – add your names here.
+Basic Electrical Engineering, First Year Engineering
+
+Team members:
+- Dhamale Samarth 
+- Deshpande Pradnyik 
+- Dalpaty Mohan 
+- Dhanawade Siddhant 
+- Chavhan Pruthviraj
